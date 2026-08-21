@@ -187,6 +187,7 @@ a start and an end and no loops.  Outputs openscad.
 Usage:
   maze.py -h
   maze.py [-x WIDTH] [-y HEIGHT] [-z DEPTH] [-r RES] [-n SPACING] [-d DIAMETER] [-m | -s  | -t ] [-f THICK] <output.scad>
+
 Options:
   -h, --help                    Show this help message and exit
   -x --width WIDTH              Number of cells wide [default: 5]
